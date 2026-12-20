@@ -118,14 +118,14 @@ fbla-connect/
 
 This app addresses all requirements from the 2025-2026 FBLA Mobile Application Development guidelines:
 
-- ✅ Member profiles with secure login
-- ✅ Event calendar with reminders
-- ✅ Access to FBLA resources and documents
-- ✅ News feed with announcements
-- ✅ Social media integration
-- ✅ Smartphone deployable (iOS & Android)
-- ✅ Runs standalone with no errors
-- ✅ Documentation and copyright compliance
+- ⚙️ Member profiles and account authentication
+- ⚙️ Event calendar and reminder workflows
+- ⚙️ Access to FBLA resources and documents
+- ⚙️ News feed and announcements
+- ⚙️ Social media integration
+- ⚙️ Designed for iOS and Android through Expo
+- ⚙️ Intended to run as a standalone mobile application (verify in the target emulator/device)
+- ⚙️ Documentation and project disclosures
 
 ## 🎨 Design System
 
@@ -146,11 +146,9 @@ The app uses a custom design system with FBLA brand colors:
 | Expo | MIT | Development platform |
 | React Native Vector Icons | MIT | Icons |
 
-## 👥 Team
+## Project context
 
-- **Developer**: [Your Name]
-- **School**: [Your School]
-- **Chapter**: [Your Chapter]
+Built as a student software engineering project for the FBLA Mobile Application Development competition. The repository is a technical prototype; feature descriptions document the intended app architecture and should not be interpreted as independently verified production functionality.
 
 ## 📝 License
 
